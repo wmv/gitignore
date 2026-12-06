@@ -21,3 +21,20 @@ TAAG,https://www.taag.com,airline,2,n
 ANGOP (agência de notícias),https://www.angop.ao,news-state,0,y
 Jornal de Angola,https://www.jornaldeangola.ao,news-state,0,y
 TPA,https://www.tpa.ao,media-state,0,y
+APIEX (agência de investimento e exportações),https://www.apiex.gov.ao,investment-agency,2,n
+BODIVA (bolsa de valores),https://www.bodiva.ao,exchange,3,n
+ANPG (agência do petróleo e gás),https://www.anpg.co.ao,energy-regulator,3,n
+Balcão Único do Empreendedor / GUE,https://www.gue.gov.ao,gov-services,2,n
+Ministério da Educação,https://www.med.gov.ao,education-ministry,1,n
+Ministério do Ensino Superior (MESCTI),https://www.mescti.gov.ao,education-ministry,1,n
+Ministério da Saúde,https://www.minsa.gov.ao,health-ministry,2,n
+Ministério da Justiça,https://www.minjusdh.gov.ao,gov-agency,2,n
+Ministério do Interior,https://www.minint.gov.ao,gov-security,3,n
+Ministério das Relações Exteriores,https://www.mirex.gov.ao,gov-foreign,3,n
+Assembleia Nacional,https://www.parlamento.ao,legislature,1,n
+Comissão Nacional Eleitoral,https://www.cne.ao,elections,3,n
+Tribunal Supremo,https://www.tribunalsupremo.ao,judiciary,2,n
+Universidade Agostinho Neto,https://www.uan.ao,university,1,n
+Universidade Católica de Angola,https://www.ucan.edu,university,1,n
+ISPTEC (instituto politécnico),https://www.isptec.co.ao,university,1,n
+ENSA (seguros),https://www.ensa.co.ao,insurance,2,n
