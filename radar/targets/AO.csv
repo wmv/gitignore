@@ -1,0 +1,23 @@
+name,url,category,tier,volatile
+Governo de Angola,https://governo.gov.ao,gov-portal,1,n
+Presidência da República,https://www.presidencia.gov.ao,gov-core,4,n
+Ministério das Finanças,https://www.minfin.gov.ao,gov-finance,3,n
+Administração Geral Tributária,https://www.agt.minfin.gov.ao,gov-finance,3,n
+Ministério das Telecomunicações (MINTTICS),https://www.minttics.gov.ao,gov-telecom,1,n
+Instituto Nacional de Estatística,https://www.ine.gov.ao,gov-agency,1,n
+INACOM (regulador telecom),https://www.inacom.gov.ao,regulator,2,n
+Banco Nacional de Angola,https://www.bna.ao,central-bank,4,n
+Banco BAI,https://www.bancobai.ao,bank,3,n
+Banco BFA,https://www.bfa.ao,bank,3,n
+Banco Millennium Atlântico,https://www.millenniumatlantico.ao,bank,3,n
+Unitel,https://www.unitel.ao,telecom,2,n
+Africell Angola,https://www.africell.ao,telecom,2,n
+Angola Cables,https://www.angolacables.co.ao,telecom-backbone,3,n
+Sonangol,https://www.sonangol.co.ao,energy-oil,4,n
+Endiama,https://www.endiama.co.ao,mining,3,n
+ENDE (eletricidade),https://www.ende.co.ao,energy-grid,4,n
+Porto de Luanda,https://www.portodeluanda.co.ao,port,3,n
+TAAG,https://www.taag.com,airline,2,n
+ANGOP (agência de notícias),https://www.angop.ao,news-state,0,y
+Jornal de Angola,https://www.jornaldeangola.ao,news-state,0,y
+TPA,https://www.tpa.ao,media-state,0,y
