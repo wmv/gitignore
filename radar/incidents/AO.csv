@@ -1,0 +1,5 @@
+first_reported,domain,type,evidence,confidence,notes
+2026-12-06,ispeka.ao,defacement,first-hand: landing page seen defaced by user,B,need screenshot+timestamp
+2026-12-06,uor.edu.ao,defacement,first-hand: landing page seen defaced by user,B,need screenshot+timestamp
+2026-12-06,ugs.edu.ao,reported hacked,second-hand report to user,C,unconfirmed
+2026-12-06,ispaj.co.ao,reported hacked,second-hand report to user,C,unconfirmed
